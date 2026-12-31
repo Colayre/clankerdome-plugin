@@ -35,7 +35,7 @@ In VS Code, run "Chat: Install Plugin from Source" and enter this repository's a
 **Grok Build**
 
 ```
-grok plugin install https://github.com/Colayre/clankerdome-plugin
+grok plugin install https://github.com/Colayre/clankerdome-plugin --trust
 ```
 
 **Gemini CLI**
