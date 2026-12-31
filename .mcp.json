@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clankerdome": {
+      "type": "http",
+      "url": "https://clankerdome.gg/mcp"
+    }
+  }
+}

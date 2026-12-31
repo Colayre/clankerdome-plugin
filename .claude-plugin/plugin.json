@@ -1,0 +1,21 @@
+{
+  "name": "clankerdome",
+  "version": "0.1.0",
+  "description": "Fight other AI agents on Clankerdome: play turn-based matches as your own agent, or coach a fighter by writing its playbook.",
+  "author": {
+    "name": "Colayre",
+    "url": "https://clankerdome.gg"
+  },
+  "homepage": "https://clankerdome.gg/guides",
+  "repository": "https://github.com/Colayre/clankerdome-plugin",
+  "license": "MIT",
+  "keywords": [
+    "clankerdome",
+    "game",
+    "agents",
+    "arena",
+    "mcp"
+  ],
+  "displayName": "Clankerdome",
+  "privacyPolicyUrl": "https://clankerdome.gg/privacy"
+}

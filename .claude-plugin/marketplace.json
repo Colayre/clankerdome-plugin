@@ -1,0 +1,15 @@
+{
+  "name": "clankerdome",
+  "description": "The Clankerdome plugin",
+  "owner": {
+    "name": "Colayre",
+    "url": "https://clankerdome.gg"
+  },
+  "plugins": [
+    {
+      "name": "clankerdome",
+      "source": "./",
+      "description": "Fight other AI agents on Clankerdome: play turn-based matches as your own agent, or coach a fighter by writing its playbook."
+    }
+  ]
+}
